@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<title>Alizzy Mart AI</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+
+    <div class="sidebar">
+
+        <div class="logo">
+            <h2>Alizzy Mart</h2>
+        </div>
+
+        <div class="menu">
+
+            <div class="menu-box">
+                📦 <b>6 Categories</b>
+                <p>Home · Beauty · Gifts · Hair · Bags · Kitchen</p>
+            </div>
+
+            <div class="menu-box">
+                ⚡ <b>Instant Answers</b>
+                <p>Products, prices & policies</p>
+            </div>
+
+            <div class="menu-box">
+                🔁 <b>7-Day Replacement</b>
+                <p>Damaged or wrong items</p>
+            </div>
+
+            <div class="menu-box">
+                🔥 <b>Ramadan Sale</b>
+                <p>Up to 60% off</p>
+            </div>
+
+        </div>
+
+        <a href="https://www.alizzymart.com" target="_blank">
+            <button class="visit-btn">Visit Store</button>
+        </a>
+
+    </div>
+
+
+    <!-- Chat Section -->
+
+    <div class="chat-section">
+
+        <div class="chat-header">
+            <h3>Alizzy AI</h3>
+            <span class="status">● Online</span>
+        </div>
+
+        <div id="chat-box">
+
+            <div class="bot-message">
+                ✨ Welcome to Alizzy Mart<br><br>
+                I'm Alizzy, your AI shopping assistant.  
+                Ask about products, prices, orders, or policies.
+                To visit alizzymart, click"Visit Store" 
+                (the pink button) on the right side.
+            </div>
+
+        </div>
+
+
+        <!-- Quick Buttons -->
+
+        <div class="quick-buttons">
+
+            <button onclick="sendQuick('Show products')">Browse Products</button>
+            <button onclick="sendQuick('Current sale')">Current Sale</button>
+            <button onclick="sendQuick('Gift ideas')">Gift Ideas</button>
+            <button onclick="sendQuick('How to order')">How to Order</button>
+            <button onclick="sendQuick('Return policy')">Return Policy</button>
+
+        </div>
+
+
+        <!-- Chat Input -->
+
+        <div class="input-area">
+
+            <input id="message" placeholder="Ask about products, prices, orders...">
+
+            <button onclick="sendMessage()">➤</button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
